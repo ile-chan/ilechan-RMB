@@ -1,0 +1,32 @@
+# Local images and resources derived from them
+/local_assets/
+/data/
+/runs/
+/models/
+/reports/
+/artifacts/
+/outputs/
+/android/app/src/main/assets/models/*
+!/android/app/src/main/assets/models/README.md
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+# Android and local environments
+.gradle/
+**/build/
+android/local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+.env
+.env.*

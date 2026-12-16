@@ -1,0 +1,16 @@
+name: rmb-offline
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy>=1.26,<3
+      - Pillow>=10
+      - opencv-python>=4.10
+      - scikit-learn>=1.5
+      - onnx>=1.17
+      - onnxruntime>=1.20
+      - pytest>=8
+# Install torch 2.8.0 + torchvision 0.23.0 from the official cu128 index,
+# then pip install -e . ; see README.md. Avoid accidentally installing CPU-only torch.
